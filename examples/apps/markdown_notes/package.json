@@ -2,7 +2,7 @@
   "private": true,
   "description": "Written by `klar install` from the [npm] table of klar.toml: edit klar.toml, not this file.",
   "dependencies": {
-    "dompurify": "3.4.18",
+    "dompurify": "3.5.0",
     "marked": "18.2.0"
   }
 }
